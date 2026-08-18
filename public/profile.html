@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>ملفي الشخصي - SWAP</title>
+    <title>ملفي الشخصي - Alsarmini Swap</title>
     <link rel="icon" href="SWAP.jpg" type="image/jpeg">
     <link rel="stylesheet" href="styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,7 +33,7 @@
             useEffect(() => {
                 window.API.getSession().then(sessionUser => {
                     if (!sessionUser) {
-window.location.href = '/SWAP/index.html';
+window.location.href = 'http://localhost/AS/index.html';
                     } else {
                         setUser(sessionUser);
                         setPhone(sessionUser.phone || '');
@@ -106,7 +106,7 @@ window.location.href = '/SWAP/index.html';
             const logout = async () => {
                 await window.API.clearSession();
                 await window.API.logout();
-                window.location.href = '/SWAP/index.html';
+                window.location.href = 'http://localhost/AS/index.html';
             };
             
             if (!user) {
@@ -130,7 +130,7 @@ window.location.href = '/SWAP/index.html';
                 <div className="app">
                     <header className="header">
                         <div className="header-content">
-                            <h1 className="logo">SWAP</h1>
+                            <h1 className="logo">Alsarmini Swap</h1>
                             <nav className="nav">
                                 <button onClick={() => window.location.href = 'dashboard.html'}>الرئيسية</button>
                                 <button onClick={() => window.location.href = 'requests.html'}>الطلبات</button>
@@ -214,6 +214,6 @@ window.location.href = '/SWAP/index.html';
 </body>
     
 <footer class="site-footer">
-<p>تم تطوير الموقع بواسطة <span style="color: #4A90D9;">Abdullah Alsarmini</span></p>
+<p>تم التطوير و التصميم بواسطة <span style="color: #4A90D9;">Abdullah Alsarmini</span></p>
      </footer>
 </html>

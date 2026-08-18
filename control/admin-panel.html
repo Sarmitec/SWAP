@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>لوحة التحكم - الأدمن</title>
+    <link rel="icon" href="../SWAP.jpg" type="image/jpeg">
     <link rel="stylesheet" href="styles/main.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -45,12 +46,12 @@
                 try {
                     const result = await window.API.getSession();
                     if (!result || result.role !== 'admin') {
-                        window.location.href = '/SWAP/index.html';
+                        window.location.href = 'http://localhost/AS/index.html';
                     } else {
                         setUser(result);
                     }
                 } catch (err) {
-                    window.location.href = '/SWAP/index.html';
+                    window.location.href = 'http://localhost/AS/index.html';
                 }
                 setLoading(false);
             };
@@ -159,7 +160,7 @@
             
             const logout = async () => {
                 await window.API.clearSession();
-                window.location.href = '/SWAP/index.html';
+                window.location.href = 'http://localhost/AS/index.html';
             };
             
             const filteredStudents = students.filter(s => 
@@ -186,6 +187,10 @@
                         <div className="admin-logo">
                             <span>⚙️</span> لوحة التحكم
                         </div>
+                        <div className="admin-credit">
+                            تم التصميم و التطوير بواسطة
+                            <div>Abdullah Alsarmini</div>
+                        </div>
                         <nav className="admin-nav">
                             <button 
                                 className={activeTab === 'dashboard' ? 'active' : ''}
@@ -210,6 +215,12 @@
                                 onClick={() => setActiveTab('logs')}
                             >
                                 📋 السجلات
+                            </button>
+                            <button 
+                                className={activeTab === 'support' ? 'active' : ''}
+                                onClick={() => window.location.href = '../public/support.html'}
+                            >
+                                🛠️ الدعم الفني
                             </button>
                             <button 
                                 className="logout-btn"
