@@ -1,0 +1,19 @@
+{
+  "name": "Alsarmini Swap",
+  "short_name": "Alsarmini Swap",
+  "description": "Alsarmini Swap",
+  "start_url": "/AS/index.html",
+  "scope": "/AS/",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#4A90D9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/AS/SWAP.jpg",
+      "sizes": "any",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
